@@ -22,7 +22,7 @@ Crissier, Vaud, Switzerland
 
 ## Selected work
 
-Products used every day by our clients. Click a project to explore it in 3D on our website.
+Products and client work. Click a project to explore it.
 
 <table>
   <tr>
@@ -61,14 +61,15 @@ Products used every day by our clients. Click a project to explore it in 3D on o
       <p>Medical communication and patient management application: secure messaging, shared records and real-time consultation scheduling.</p>
     </td>
     <td valign="top" width="50%">
-      <h3>In development</h3>
-      <sub>WORK IN PROGRESS</sub>
-      <p><b><a href="https://github.com/SyncYourSite/sys-hub">SyS Hub</a></b> (open source, AGPL-3.0)<br>Self-hosted control room for Claude Code agents: workflows across your own machines over SSH, humans in the loop, no stored credentials.<br><sub>TypeScript &nbsp;·&nbsp; SSH &nbsp;·&nbsp; MCP &nbsp;·&nbsp; Self-hosted</sub></p>
-      <p><b>Swiss driving simulator</b><br>A 3D environment where a neural network learns to drive on simulated Swiss roads, among other cars.<br><sub>C++ &nbsp;·&nbsp; Python</sub></p>
-      <p><b>OpenWA</b> (<a href="https://github.com/SyncYourSite/OpenWA">public fork</a>)<br>Self-hosted WhatsApp API gateway, with fixes for running behind a reverse proxy.<br><sub>TypeScript &nbsp;·&nbsp; Docker</sub></p>
+      <a href="https://github.com/SyncYourSite/sys-hub"><img src="https://github.com/SyncYourSite/sys-hub/raw/main/docs/screenshots/workflow-question.png" alt="SyS Hub" width="100%"></a>
+      <h3><a href="https://github.com/SyncYourSite/sys-hub">SyS Hub</a></h3>
+      <sub>OPEN SOURCE &nbsp;·&nbsp; WORK IN PROGRESS &nbsp;·&nbsp; TYPESCRIPT &nbsp;·&nbsp; SSH &nbsp;·&nbsp; MCP</sub>
+      <p>Self-hosted control room for Claude Code agents. Workflows run across your own machines over SSH, with humans in the loop and no stored credentials.</p>
     </td>
   </tr>
 </table>
+
+**Also:** Swiss driving simulator (in development, C++ and Python) &nbsp;·&nbsp; [OpenWA](https://github.com/SyncYourSite/OpenWA) (public fork of a self-hosted WhatsApp API gateway)
 
 > Client and production source code is private by design. This page only shows public product pages and descriptions.
 
