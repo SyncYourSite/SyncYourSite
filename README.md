@@ -63,7 +63,7 @@ Products used every day by our clients. Click a project to explore it in 3D on o
     <td valign="top" width="50%">
       <h3>In development</h3>
       <sub>WORK IN PROGRESS</sub>
-      <p><b>AI workflow and team management</b><br>A platform to structure workflows and manage development teams working with AI.</p>
+      <p><b><a href="https://github.com/SyncYourSite/sys-hub">SyS Hub</a></b> (open source, AGPL-3.0)<br>Self-hosted control room for Claude Code agents: workflows across your own machines over SSH, humans in the loop, no stored credentials.<br><sub>TypeScript &nbsp;·&nbsp; SSH &nbsp;·&nbsp; MCP &nbsp;·&nbsp; Self-hosted</sub></p>
       <p><b>Swiss driving simulator</b><br>A 3D environment where a neural network learns to drive on simulated Swiss roads, among other cars.<br><sub>C++ &nbsp;·&nbsp; Python</sub></p>
       <p><b>OpenWA</b> (<a href="https://github.com/SyncYourSite/OpenWA">public fork</a>)<br>Self-hosted WhatsApp API gateway, with fixes for running behind a reverse proxy.<br><sub>TypeScript &nbsp;·&nbsp; Docker</sub></p>
     </td>
