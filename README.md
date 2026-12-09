@@ -63,7 +63,6 @@ Products used every day by our clients. Click a project to explore it in 3D on o
     <td valign="top" width="50%">
       <h3>In development</h3>
       <sub>WORK IN PROGRESS</sub>
-      <p><b>Mon Livreur</b><br>Food-delivery marketplace for villages in the Vaud countryside that the large platforms do not serve.<br><sub>Next.js &nbsp;·&nbsp; NestJS &nbsp;·&nbsp; Mollie Connect</sub></p>
       <p><b>Swiss driving simulator</b><br>A 3D environment where a neural network learns to drive on simulated Swiss roads, among other cars.<br><sub>C++ &nbsp;·&nbsp; Python</sub></p>
       <p><b>OpenWA</b> (<a href="https://github.com/SyncYourSite/OpenWA">public fork</a>)<br>Self-hosted WhatsApp API gateway, with fixes for running behind a reverse proxy.<br><sub>TypeScript &nbsp;·&nbsp; Docker</sub></p>
     </td>
